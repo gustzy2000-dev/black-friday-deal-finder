@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Black Friday Deal Finder</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <h1 class="site-title">DealHunt</h1>
+    <p class="site-tagline">Black Friday &amp; Cyber Monday 2026 — real deals, checked today</p>
+  </div>
+</header>
+
+<main class="page">
+  <section class="controls" aria-label="Find deals">
+    <input id="search" type="search" placeholder="Search a product or store…" autocomplete="off">
+    <div class="control-row">
+      <label for="store-select">Store</label>
+      <select id="store-select">
+        <option value="All">All stores</option>
+      </select>
+      <label for="sort-select">Sort</label>
+      <select id="sort-select">
+        <option value="discount">Biggest discount</option>
+        <option value="price">Lowest price</option>
+        <option value="store">Store A–Z</option>
+      </select>
+    </div>
+    <div id="category-chips" class="chip-row" aria-label="Category"></div>
+    <div id="discount-chips" class="chip-row" aria-label="Minimum discount"></div>
+  </section>
+
+  <section id="summary" aria-live="polite"></section>
+  <p id="result-count" class="result-count"></p>
+  <section id="deal-grid" class="deal-grid" aria-label="Deals"></section>
+</main>
+
+<footer class="site-footer">
+  <p>Every price was checked on Nov 28, 2026 against a named deals source, shown on each card.
+  Discounts are computed from the sale and usual prices at the same store.
+  Prices can change — always confirm on the store page before you buy.</p>
+  <p>DealHunt is an independent deal finder. Store names belong to their owners; no store
+  logos or brand assets are used here.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
